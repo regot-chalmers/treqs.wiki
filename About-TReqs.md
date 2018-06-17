@@ -1,5 +1,4 @@
 Requirements engineering is crucial to support agile development of large systems with long lifetimes. 
-# About TReqs
 
 ## The Problem
 Agile cross-functional teams must be aware of requirements at system level and able to efficiently propose updates to those requirements. 
