@@ -25,7 +25,13 @@ We intend to base our life demo based on the six user stories presented in the e
 We will show how requirements are represented in markdown, which meta data we typically store and how a requirements document is stored in relation to other software artefacts.
 
 #### User stories
-For each user story, we would explain the key concerns of the main actor and the general context in which the interaction with T-Reqs would take place. 
+For each user story, we demonstrate the key concerns of the main actor and the general context in which the interaction with T-Reqs would take place. In addition, we provide manual test cases that offer a step by step guide on how to demonstrate that a user story can be fulfilled through T-Reqs. This allows flexible demonstration, e.g. for a given audience, we can pick the user story most interesting to them and then move step by step through the test. Without any preference from the audience, the following order gives a good overview:
+
+1. Show user stories on [github issues](https://github.com/regot-chalmers/treqs/issues?q=is%3Aissue+is%3Aopen+label%3A%22user+story%22)  or on [git](https://github.com/regot-chalmers/treqs/blob/master/requirements/US_all.md)
+1. Then go to [manual tests](https://github.com/regot-chalmers/treqs/blob/master/tests/TC_manual.md) (btw: the test cases link to US1, which does not exist!)
+
+
+ 
 For example:
 
 >**US1** As a member of a XFT, I want to
